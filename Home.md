@@ -1,0 +1,2 @@
+Welcome to the corona_scrapper wiki!
+this a full MERN app that triggers the node server to start web scraping process then grab the data and pass it to the react front-end which will process it and show it to the end user. 
